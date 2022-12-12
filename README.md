@@ -30,3 +30,6 @@ Dengan adanya DonoBox, pengguna dapat berdonasi atau bersedekah sebagai bentuk s
 3. Branch-branch modul yang sudah selesai digabungkan ke branch utama untuk dideploy
 4. Codebase yang sudah selesai kemudian dibuat menjadi file APK
 5. File APK dari Codebase aplikasi diunggah ke *cloud platform* Firebase
+
+## Tautan APK
+[https://github.com/tsanny/DonoBox-Mobile-App/releases/tag/pre](https://github.com/tsanny/DonoBox-Mobile-App/releases/tag/pre)
